@@ -39,10 +39,11 @@ export default function App() {
           return data;
         },
       });
-      console.log('Upload concluído:', response.data);
 
+      console.log('Upload concluído:', response.data);
       setWords(response.data.words);
       setStep('result');
+
     } catch (error) {
       console.error('Erro no upload:', error);
       Alert.alert('Erro', 'Erro ao processar o vídeo');
